@@ -1,5 +1,4 @@
 User-agent: *
 Allow: /
 
-# Sitemap Location
 Sitemap: https://myg-1107.github.io/Puppireddy-Vishwateja/sitemap.xml
