@@ -8,6 +8,7 @@ A responsive, static portfolio for sharing software engineering experience, sele
 
 - Recruiter-focused introduction with a clear remote-opportunity signal.
 - Sections for experience, projects, skills, education and certifications.
+- A dedicated, print-ready résumé at `resume.html` with a browser Print / Save as PDF action.
 - Responsive navigation with keyboard support.
 - Light and dark themes, including system preference detection.
 - Semantic HTML, accessible focus states and reduced-motion support.
@@ -28,7 +29,7 @@ Then visit http://localhost:8000.
 
 ## Content to keep current
 
-Before sharing this portfolio with recruiters, confirm that the internship end date, CGPA, graduation year, certifications and project descriptions are still accurate. Add a résumé PDF and direct source/demo links for projects when the owner has verified public versions available. The current site intentionally does not link to a missing or placeholder résumé.
+Before sharing this portfolio with recruiters, confirm that the internship end date, CGPA, graduation year, certifications and project descriptions are still accurate. The résumé is provided as a print-ready HTML page; visitors can open it in a new tab and use Print / Save as PDF. Confirm the internship end date and personal academic details before using it for applications. Publish source/demo links for the remaining projects when verified public versions are available.
 
 ## Structure
 
