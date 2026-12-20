@@ -35,6 +35,7 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/pages.css">
 
   <script type="application/ld+json">
   {
@@ -95,13 +96,14 @@
       </button>
 
       <nav class="site-nav" id="site-nav" aria-label="Main navigation">
-        <a class="nav-link" href="#about">About</a>
-        <a class="nav-link" href="#experience">Experience</a>
-        <a class="nav-link" href="#projects">Projects</a>
-        <a class="nav-link" href="#skills">Skills</a>
-        <a class="nav-link" href="#education">Education</a>
+        <a class="nav-link" href="index.html" aria-current="page">Home</a>
+        <a class="nav-link" href="about.html">About</a>
+        <a class="nav-link" href="projects.html">Projects</a>
+        <a class="nav-link" href="experience.html">Experience</a>
+        <a class="nav-link" href="skills.html">Skills</a>
+        <a class="nav-link" href="education.html">Education</a>
         <a class="nav-link" href="resume.html" target="_blank" rel="noopener noreferrer">Résumé <span aria-hidden="true">↗</span></a>
-        <a class="nav-link nav-contact" href="#contact">Let's connect <span aria-hidden="true">↗</span></a>
+        <a class="nav-link nav-contact" href="contact.html">Contact</a>
         <button class="theme-toggle" id="theme-toggle" type="button" aria-label="Switch to dark theme" title="Switch theme">
           <svg class="theme-icon theme-icon-sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4"></circle><path d="M12 2v2m0 16v2M4.93 4.93l1.42 1.42m11.3 11.3 1.42 1.42M2 12h2m16 0h2M4.93 19.07l1.42-1.42m11.3-11.3 1.42-1.42"></path></svg>
           <svg class="theme-icon theme-icon-moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20.5 14.2A8.5 8.5 0 0 1 9.8 3.5 8.5 8.5 0 1 0 20.5 14.2Z"></path></svg>
@@ -152,6 +154,23 @@
       <div class="container hero-bottom">
         <span>BASED IN SOFTWARE, CURIOUS ABOUT WHAT'S NEXT</span>
         <a href="#about">Scroll to explore <span aria-hidden="true">↓</span></a>
+      </div>
+    </section>
+
+    <section class="page-hub" aria-labelledby="page-hub-title">
+      <div class="container">
+        <div class="page-hub-heading">
+          <div><p class="eyebrow">EXPLORE THE PORTFOLIO</p><h2 id="page-hub-title">A little more about my work.</h2></div>
+          <p>Browse focused pages for my background, projects, experience and technical skills.</p>
+        </div>
+        <div class="page-link-grid">
+          <a class="page-link-card" href="about.html"><span class="page-link-icon">01</span><span class="page-link-copy"><strong>About me</strong><span>Interests, approach and role preferences.</span></span><span class="page-link-arrow">↗</span></a>
+          <a class="page-link-card" href="projects.html"><span class="page-link-icon">02</span><span class="page-link-copy"><strong>Projects</strong><span>Filter work across web, AI and data.</span></span><span class="page-link-arrow">↗</span></a>
+          <a class="page-link-card" href="experience.html"><span class="page-link-icon">03</span><span class="page-link-copy"><strong>Experience</strong><span>Internship and engineering contributions.</span></span><span class="page-link-arrow">↗</span></a>
+          <a class="page-link-card" href="skills.html"><span class="page-link-icon">04</span><span class="page-link-copy"><strong>Technical skills</strong><span>Languages, frameworks and tools.</span></span><span class="page-link-arrow">↗</span></a>
+          <a class="page-link-card" href="education.html"><span class="page-link-icon">05</span><span class="page-link-copy"><strong>Education</strong><span>Academic background and certifications.</span></span><span class="page-link-arrow">↗</span></a>
+          <a class="page-link-card" href="contact.html"><span class="page-link-icon">06</span><span class="page-link-copy"><strong>Contact</strong><span>Remote opportunities and professional links.</span></span><span class="page-link-arrow">↗</span></a>
+        </div>
       </div>
     </section>
 
@@ -334,12 +353,16 @@
     </section>
   </main>
 
+  
   <footer class="site-footer">
     <div class="container footer-layout">
-      <a class="footer-brand" href="#top"><span class="brand-mark" aria-hidden="true">PV</span><span>Puppireddy Vishwateja</span></a>
+      <a class="footer-brand" href="index.html"><span class="brand-mark" aria-hidden="true">PV</span><span>Puppireddy Vishwateja</span></a>
       <p>Designed with care. Built for the next opportunity.</p>
       <span>© <span id="current-year">2026</span> · All rights reserved.</span>
     </div>
+    <nav class="container page-footer-nav" aria-label="Explore portfolio pages">
+      <a href="index.html">Home</a><a href="about.html">About</a><a href="projects.html">Projects</a><a href="experience.html">Experience</a><a href="skills.html">Skills</a><a href="education.html">Education</a><a href="resume.html">Résumé</a><a href="contact.html">Contact</a>
+    </nav>
   </footer>
 
   <script src="js/script.js" defer></script>
