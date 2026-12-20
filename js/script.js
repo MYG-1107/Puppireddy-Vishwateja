@@ -86,4 +86,34 @@
   }
 
   if (yearElement) yearElement.textContent = String(new Date().getFullYear());
+
+  // Accessible category filters for the standalone project directory.
+  const projectFilters = document.querySelectorAll("[data-filter]");
+  const projectCards = document.querySelectorAll("[data-category]");
+  const projectCount = document.getElementById("project-count");
+
+  if (projectFilters.length && projectCards.length) {
+    const updateProjectFilter = (filter) => {
+      let visible = 0;
+      projectCards.forEach((card) => {
+        const matches = filter === "all" || card.dataset.category === filter;
+        card.classList.toggle("is-hidden", !matches);
+        if (matches) visible += 1;
+      });
+      if (projectCount) {
+        projectCount.textContent = visible === 1 ? "Showing 1 project" : `Showing ${visible} projects`;
+      }
+    };
+
+    projectFilters.forEach((button) => {
+      button.addEventListener("click", () => {
+        const filter = button.dataset.filter || "all";
+        projectFilters.forEach((item) => {
+          item.setAttribute("aria-pressed", String(item === button));
+        });
+        updateProjectFilter(filter);
+      });
+    });
+    updateProjectFilter("all");
+  }
 })();
