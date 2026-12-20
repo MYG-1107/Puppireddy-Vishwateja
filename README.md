@@ -7,6 +7,8 @@ A responsive, static portfolio for sharing software engineering experience, sele
 ## Highlights
 
 - Recruiter-focused introduction with a clear remote-opportunity signal.
+- Dedicated pages for About, Projects, Experience, Skills, Education and Contact.
+- A filterable project directory with categories for full-stack, web, AI/ML and data work.
 - Sections for experience, projects, skills, education and certifications.
 - A dedicated, print-ready résumé at `resume.html` with a browser Print / Save as PDF action.
 - Responsive navigation with keyboard support.
